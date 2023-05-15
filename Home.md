@@ -1,4 +1,5 @@
-### Welcome to the STM32_Motor_control wiki!
+# Getting started
+Welcome to the STM32_Motor_control wiki!
 
 I hope that this project will grow in a full-operational product that will help students to learn robotics.
 
