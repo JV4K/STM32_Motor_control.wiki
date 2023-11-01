@@ -9,4 +9,5 @@ Software I use:
 1. STM32CubeMX - for initial code generation
 2. STM32CubeIde (Eclipse) - codewriting
 
-I am using HAL for now, but I hope that one day I'll completely move to CMSIS-only. Will probably use Keil instead of Eclipse
+I am using HAL for now, maybe CMSIS later.
+Hope to move to some nicer editor, such as VSCode
